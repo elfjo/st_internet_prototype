@@ -28,7 +28,7 @@ sidebar: false
         - Hüfte
         - Knie
         - Wirbelsäule
-    - **[Video zum Eintrittsprozess](review/15-video.qmd)**
+    - **[Video zum Eintrittsprozess](review/15-video.qmd)** · [Arbeitstext zum Mitschreiben →](https://board.net/p/ViD30txtST)
 - Couvert
     - **[Anmeldebestätigung](review/16-brief.qmd)**
     - **[Faltblatt «Ihr Eintritt»](review/17-heft.qmd)**
