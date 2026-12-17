@@ -21,7 +21,7 @@ Entwurf vom 27. November 2026. Die Seite beschreibt den Ablauf in der Klinik. Di
 
 - **Ihre Kardiologin oder Ihr Kardiologe** sagt Ihnen, was Sie vor dem Herzkatheter essen und trinken dürfen, welche Medikamente Sie nehmen und ob Sie voraussichtlich über Nacht bleiben. Fehlt Ihnen eine dieser Angaben, oder sind Sie nicht mehr sicher? Dann rufen Sie in der Praxis an.
 - **Die Klinik** schickt Ihnen die Formulare und die Eintrittszeit und betreut Sie am Tag des Herzkatheters. Davon handelt diese Seite.
-- **Ist eine Narkose geplant?** Das sagt Ihnen Ihre Kardiologin oder Ihr Kardiologe vorher. Dann lesen Sie zusätzlich den Abschnitt [Wenn Ihr Herzkatheter mit Narkose geplant ist](#narkose). Alle anderen brauchen ihn nicht.
+- **Ist eine Anästhesie geplant?** Das sagt Ihnen Ihre Kardiologin oder Ihr Kardiologe vorher. Dann lesen Sie zusätzlich den Abschnitt [Wenn Ihr Herzkatheter mit Anästhesie geplant ist](#narkose). Alle anderen brauchen ihn nicht.
 :::
 
 ## Vor dem Herzkatheter {#vorher}
@@ -46,7 +46,7 @@ Sie melden sich zur Eintrittszeit aus der SMS an der Réception und halten den A
 
 Von der Réception gehen Sie in den Herzkatheterbereich oder in die Tagesklinik. Dort warten Sie, bis es so weit ist. [Wie lange das Warten dauern kann und ob eine Begleitperson dabei sein darf.]{.ph}
 
-Ohne Narkose sind Sie während des Herzkatheters wach. Der Katheter wird am Handgelenk oder in der Leiste eingeführt. Welche Stelle es bei Ihnen ist, erfahren Sie vom Team.
+Ohne Anästhesie sind Sie während des Herzkatheters wach. Der Katheter wird am Handgelenk oder in der Leiste eingeführt. Welche Stelle es bei Ihnen ist, erfahren Sie vom Team.
 
 ## Nach dem Herzkatheter {#danach}
 
@@ -96,16 +96,16 @@ Melden Sie sich sofort bei diesen Anzeichen:
 Rufen Sie Ihre Kardiologin, Ihren Kardiologen oder das Notfallzentrum der Klinik an: [Nummer des Notfallzentrums, rund um die Uhr]{.ph}. Bei Brustschmerz oder Atemnot wählen Sie direkt den Notruf **144**.
 :::
 
-## Wenn Ihr Herzkatheter mit Narkose geplant ist {#narkose}
+## Wenn Ihr Herzkatheter mit Anästhesie geplant ist {#narkose}
 
-Ob eine Narkose geplant ist, sagt Ihnen Ihre Kardiologin oder Ihr Kardiologe vorher. Dann gilt alles, was oben steht, mit diesen Ausnahmen:
+Ob eine Anästhesie geplant ist, sagt Ihnen Ihre Kardiologin oder Ihr Kardiologe vorher. Dann gilt alles, was oben steht, mit diesen Ausnahmen:
 
 ::: tun
 - **Gesundheitsfragebogen:** Sie erhalten von der Anästhesie eine E-Mail mit dem Link zum Online-Fragebogen und eine SMS mit einem Sicherheitscode. Das ist Schritt 1 im Faltblatt.
-- **Narkosegespräch:** Meist laden wir Sie vorher in die Anästhesie-Sprechstunde ein. Für den Termin melden wir uns bei Ihnen. Am Vortag ruft Sie Ihre Anästhesieärztin oder Ihr Anästhesiearzt an. Das ist Schritt 3 im Faltblatt.
+- **Anästhesiegespräch:** Meist laden wir Sie vorher in die Anästhesie-Sprechstunde ein. Für den Termin melden wir uns bei Ihnen. Am Vortag ruft Sie Ihre Anästhesieärztin oder Ihr Anästhesiearzt an. Das ist Schritt 3 im Faltblatt.
 - **Essen und Trinken:** Für Sie gelten die Zeiten im Kasten des Faltblatts.
 - **Medikamente:** Es gilt, was Ihre Kardiologin oder Ihr Kardiologe Ihnen sagt, auch beim Blutverdünner.
-- **Fragen zur Narkose** beantwortet die Anästhesie, +41 41 208 33 88.
+- **Fragen zur Anästhesie** beantwortet die Anästhesie, +41 41 208 33 88.
 :::
 
 ::: mini-nav
@@ -118,7 +118,7 @@ Ob eine Narkose geplant ist, sagt Ihnen Ihre Kardiologin oder Ihr Kardiologe vor
 
 - **Herzkatheter, Essen, Trinken, Medikamente:** <br>Praxis Ihrer Kardiologin oder Ihres Kardiologen
 - **Eintritt und Termin:** <br>Patientendisposition, +41 41 208 30 12, Montag bis Freitag, 8 bis 12 Uhr und 13 bis 17 Uhr
-- **Narkose und Gesundheitsfragebogen, wenn eine Narkose geplant ist:** <br>Anästhesie, +41 41 208 33 88, Montag bis Freitag [Zeiten]{.ph}
+- **Anästhesie und Gesundheitsfragebogen, wenn eine Anästhesie geplant ist:** <br>Anästhesie, +41 41 208 33 88, Montag bis Freitag [Zeiten]{.ph}
 - **Dringend, rund um die Uhr:** <br>[Notfallzentrum]{.ph}. Bei Atemnot oder Brustschmerz direkt **144**
 :::
 :::

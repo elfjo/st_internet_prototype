@@ -17,7 +17,7 @@ Entwurf vom 27. November 2026, abgeleitet von der Seite für den stationären Ei
 [Danke für Ihr Vertrauen in die Klinik St. Anna. Sie kommen für einen Eingriff zu uns und gehen am gleichen Tag wieder nach Hause. Diese Seite führt Sie vom Tag der Anmeldung bis zur ersten Woche zu Hause. Jeder Abschnitt erklärt, was wir tun und was in Ihrer Hand liegt.]{.lede}
 
 ::: weiche
-**Kommen Sie zu einem Herzkatheter?** Dann gilt für Sie einiges anders, vor allem wenn er ohne Narkose stattfindet. Lesen Sie bitte zuerst hier: [Ihr Herzkatheter, Schritt für Schritt →](herzkatheter.qmd)
+**Kommen Sie zu einem Herzkatheter?** Dann gilt für Sie einiges anders, vor allem wenn er ohne Anästhesie stattfindet. Lesen Sie bitte zuerst hier: [Ihr Herzkatheter, Schritt für Schritt →](herzkatheter.qmd)
 :::
 
 ## So läuft Ihr Eingriff ab {#kurz}
@@ -26,7 +26,7 @@ Tippen Sie auf den Schritt, bei dem Sie gerade stehen. Was bei Ihnen schon erled
 
 ::: kurzliste
 1. [Nach der Anmeldung:](#heute) Gesundheitsfragebogen, Formulare aus dem Couvert, bei Bedarf ein Bericht Ihrer Hausärztin oder Ihres Hausarztes
-2. [Bis zum Eintritt:](#wochen) Narkosegespräch, Abholung und erste Nacht zu Hause organisieren
+2. [Bis zum Eintritt:](#wochen) Anästhesiegespräch, Abholung und erste Nacht zu Hause organisieren
 3. [Am Vortag:](#vortag) Eintrittszeit per SMS, Zeiten für Essen und Trinken, packen
 4. [Am Tag des Eingriffs:](#eintrittstag) Ankommen, warten, Eingriff, erholen, nach Hause
 5. [Zu Hause:](#zuhause) die erste Nacht und die erste Woche
@@ -64,31 +64,31 @@ Per Post erhalten Sie später ein **Couvert** von uns. Darin sind die Anmeldebes
 ### Was in Ihrer Hand liegt
 
 ::: tun
-- Sie füllen den **Gesundheitsfragebogen** innerhalb von [5 Tagen]{.ph} aus. Rechnen Sie mit 10 bis 60 Minuten. Ihre Antworten dienen dazu, das Narkosegespräch und medizinische Abklärungen zu planen. Falls Sie den Fragebogen schon ausgefüllt haben, ist dieser Punkt erledigt.
+- Sie füllen den **Gesundheitsfragebogen** innerhalb von [5 Tagen]{.ph} aus. Rechnen Sie mit 10 bis 60 Minuten. Ihre Antworten dienen dazu, das Anästhesiegespräch und medizinische Abklärungen zu planen. Falls Sie den Fragebogen schon ausgefüllt haben, ist dieser Punkt erledigt.
 - Kommen Sie mit dem Fragebogen nicht weiter? Dann lassen Sie ihn offen. Wir rufen Sie nach etwa [5 Tagen]{.ph} an.
 - Wenn später das Couvert per Post ankommt, lesen Sie zuerst das beiliegende **Faltblatt**. Es erklärt Ihnen alle Schritte und zu jedem Formular, was Sie damit tun. Die Formulare, die an uns zurückgehen, schicken Sie möglichst bald im beiliegenden Rücksendecouvert.
-- Sind Sie über 70 Jahre alt, oder haben Sie eine Krankheit an Herz oder Kreislauf oder eine andere gesundheitliche Einschränkung? Dann gehen Sie bitte jetzt zu Ihrer **Hausärztin oder Ihrem Hausarzt** und lassen dort einen Gesundheitsbericht ausstellen. Bitten Sie die Praxis, den Bericht an zuweiserberichte@hirslanden.ch zu schicken.
+- Sind Sie über 70 Jahre alt, haben Sie eine Krankheit an Herz oder Lunge, oder schränkt Ihre Gesundheit Sie im Alltag ein? Dann gehen Sie bitte bald zu Ihrer **Hausärztin oder Ihrem Hausarzt** für eine Abklärung vor dem Eingriff. Bitten Sie die Praxis, die Unterlagen an zuweiserberichte@hirslanden.ch zu senden.
 :::
 ::::::
 
 ::::: station
-## Bis zum Eintritt: Vorbereitung und Narkosegespräch {#wochen}
+## Bis zum Eintritt: Vorbereitung und Anästhesiegespräch {#wochen}
 
 [Wann]{.wann} Zwischen Anmeldung und Eingriff. Das können mehrere Wochen sein oder wenige Tage.
 
 ### Was wir tun
 
-Wir besprechen Ihre Narkose mit Ihnen, spätestens am Vortag am Telefon (siehe [Am Vortag](#vortag)). Je nach Eingriff und Gesundheitszustand **bieten wir Sie vorher zusätzlich in die Anästhesie-Sprechstunde auf**. Dieses Gespräch findet in der Klinik oder am Telefon statt. Für den Termin melden wir uns bei Ihnen. Im Gespräch mit der Anästhesieärztin oder dem Anästhesiearzt wird Ihre Narkose auf Sie abgestimmt. Sie können dort auch alles fragen, was Sie zur Narkose wissen möchten.
+Wir besprechen Ihre Anästhesie mit Ihnen, spätestens am Vortag am Telefon (siehe [Am Vortag](#vortag)). Je nach Eingriff und Gesundheitszustand **bieten wir Sie vorher zusätzlich in die Anästhesie-Sprechstunde auf**. Dieses Gespräch findet in der Klinik oder am Telefon statt. Für den Termin melden wir uns bei Ihnen. Im Gespräch mit der Anästhesieärztin oder dem Anästhesiearzt wird Ihre Anästhesie auf Sie abgestimmt. Sie können dort auch alles fragen, was Sie zur Anästhesie wissen möchten.
 
 ### Was in Ihrer Hand liegt
 
 ::: tun
-- Sie organisieren, wer Sie nach dem Eingriff abholt und nach Hause begleitet. Nach einer Narkose dürfen Sie 24 Stunden nicht selbst fahren.
+- Sie organisieren, wer Sie nach dem Eingriff abholt und nach Hause begleitet. Nach einer Anästhesie dürfen Sie 24 Stunden nicht selbst fahren.
 - Sie sorgen dafür, dass in der ersten Nacht jemand bei Ihnen zu Hause ist. [Anforderung der Anästhesie bestätigen: Begleitung auf dem Heimweg, Betreuung in der ersten Nacht.]{.ph}
 - Haben Sie niemanden, der Sie abholt oder bei Ihnen bleibt? Dann lesen Sie den Abschnitt [Wenn Sie Unterstützung brauchen](#unterstuetzung) am Schluss dieser Seite.
 - Nehmen Sie Blutverdünner oder Diabetesmedikamente? Dann sagt Ihnen die Anästhesie oder Ihre Ärztin oder Ihr Arzt, ob Sie diese vor dem Eingriff weglassen sollen und ab welchem Tag. Bis dahin nehmen Sie sie wie gewohnt.
 - Alle anderen Medikamente nehmen Sie weiter wie gewohnt. Sind Änderungen nötig, sagt es Ihnen die Anästhesie oder Ihre Ärztin oder Ihr Arzt.
-- Bei Fieber, Husten oder Erkältung vor dem Eingriff rufen Sie die Anästhesie an: +41 41 208 33 88. Das gilt auch kurz vor dem Eintritt und wenn es Ihnen insgesamt schlechter geht. Diese Information ist sehr wichtig für uns.
+- Haben Sie kurz vor dem Eintritt Fieber oder Husten mit Auswurf, oder geht es Ihnen deutlich schlechter? Dann rufen Sie die Anästhesie an: +41 41 208 33 88. Diese Information ist sehr wichtig für uns.
 :::
 
 ::: hilft
@@ -113,7 +113,7 @@ Vier Dinge helfen Ihnen bei der Vorbereitung:
 
 **Ihre Eintrittszeit.** Am Vortag erhalten Sie **per SMS** die Uhrzeit, zu der Sie in der Klinik sein sollen. Haben Sie keine Handynummer, oder ist bis 14 Uhr keine SMS gekommen? Dann rufen Sie uns am selben Nachmittag an, bis 17 Uhr: Patientendisposition, +41 41 208 30 12.
 
-**Der Anruf zur Narkose.** Am Vortag **ruft Sie Ihre Anästhesieärztin oder Ihr Anästhesiearzt an**, auch wenn Sie schon in der Anästhesie-Sprechstunde waren. Vor einem Eingriff am Montag kann dieser Anruf schon am Freitag oder am Sonntag kommen. Halten Sie dafür Ihre Medikamentenliste bereit. [Zeitfenster des Anrufs; was gilt, wenn Sie den Anruf verpassen: Rückrufnummer oder zweiter Versuch?.]{.ph}
+**Der Anruf der Anästhesie.** Am Vortag **ruft Sie Ihre Anästhesieärztin oder Ihr Anästhesiearzt an**, auch wenn Sie schon in der Anästhesie-Sprechstunde waren. Vor einem Eingriff am Montag kann dieser Anruf schon am Freitag oder am Sonntag kommen. Halten Sie dafür Ihre Medikamentenliste bereit. [Zeitfenster des Anrufs; was gilt, wenn Sie den Anruf verpassen: Rückrufnummer oder zweiter Versuch?.]{.ph}
 
 ### Was in Ihrer Hand liegt
 
@@ -138,7 +138,7 @@ Vier Dinge helfen Ihnen bei der Vorbereitung:
 
 ### Was wir tun und wie der Tag abläuft
 
-**Morgens zu Hause.** Bis 6 Stunden vor der Eintrittszeit aus der SMS dürfen Sie eine leichte Mahlzeit essen, zum Beispiel Brot mit Konfitüre. Bis 2 Stunden vorher dürfen Sie Wasser, Tee oder Kaffee ohne Milch trinken. Danach nehmen Sie nichts mehr zu sich, auch keine Bonbons und keinen Kaugummi. So schützen Sie Ihre Atemwege während der Narkose. Ihre Medikamente nehmen Sie mit einem Schluck Wasser, so wie Sie es mit der Anästhesie besprochen haben.
+**Morgens zu Hause.** Bis 6 Stunden vor der Eintrittszeit aus der SMS dürfen Sie eine leichte Mahlzeit essen, zum Beispiel Brot mit Konfitüre. Bis 2 Stunden vorher dürfen Sie Wasser, Tee oder Kaffee ohne Milch trinken. Danach nehmen Sie nichts mehr zu sich, auch keine Bonbons und keinen Kaugummi. So schützen Sie Ihre Atemwege während der Anästhesie. Ihre Medikamente nehmen Sie mit einem Schluck Wasser, so wie Sie es mit der Anästhesie besprochen haben.
 
 **Anreise.** [Adresse, Eingang, öffentlicher Verkehr; Luzern oder Meggen. In Luzern sind während des Umbaus Parkplätze knapp. Lassen Sie sich am besten bringen.]{.ph}
 
@@ -157,7 +157,7 @@ Vier Dinge helfen Ihnen bei der Vorbereitung:
 
 **Wenn eine Begleitperson dabei ist.** Sie darf mitkommen und am Platz mit Ihnen warten, sie muss aber nicht bleiben. Nur wenn sehr viel Betrieb ist, bittet die Pflege sie, draussen zu warten. Möchte Ihre Begleitperson nicht in der Klinik warten, gibt sie ihre Telefonnummer an. Wir rufen sie an, sobald feststeht, wann sie Sie abholen kann.
 
-**Eingriff.** Wenn es so weit ist, bringt Sie eine Pflegefachperson in den Operationsbereich. Dort empfängt Sie das Operationsteam und bleibt während des ganzen Eingriffs bei Ihnen. Bei einer Vollnarkose schlafen Sie während des ganzen Eingriffs tief. Bei einer Teilnarkose spüren Sie im betäubten Bereich nichts und können wach bleiben oder leicht schlafen, so wie Sie es mit der Anästhesie besprochen haben. Das Anästhesieteam achtet die ganze Zeit auf Ihre Atmung, Ihren Kreislauf und Ihr Wohlergehen. Sie wachen im Aufwachraum auf. Wenn Sie aufwachen, ist jemand bei Ihnen.
+**Eingriff.** Wenn es so weit ist, bringt Sie eine Pflegefachperson in den Operationsbereich. Dort empfängt Sie das Operationsteam und bleibt während des ganzen Eingriffs bei Ihnen. Bei einer Allgemeinanästhesie (Vollnarkose) schlafen Sie während des ganzen Eingriffs tief. Bei einer Regionalanästhesie (Teilnarkose) spüren Sie im betäubten Bereich nichts und können wach bleiben oder leicht schlafen, so wie Sie es mit der Anästhesie besprochen haben. Das Anästhesieteam achtet die ganze Zeit auf Ihre Atmung, Ihren Kreislauf und Ihr Wohlergehen. Sie wachen im Aufwachraum auf. Wenn Sie aufwachen, ist jemand bei Ihnen.
 
 **Erholen.** Aus dem Aufwachraum kommen Sie an Ihren Platz im Vorbereitungsbereich zurück. Dort erholen Sie sich, und Sie essen und trinken etwas, sobald die Pflege das OK gibt.
 
@@ -185,7 +185,7 @@ Vier Dinge helfen Ihnen bei der Vorbereitung:
 
 Die Erholung beginnt gleich nach dem Eingriff. Sie können selbst viel dazu beitragen:
 
-- Am ersten Abend ruhen Sie sich aus. Nach einer Narkose können Sie noch müde und etwas langsamer sein als sonst.
+- Am ersten Abend ruhen Sie sich aus. Nach einer Anästhesie können Sie noch müde und etwas langsamer sein als sonst.
 - Gehen Sie jeden Tag etwas mehr. Das regt Kreislauf, Atmung und Verdauung an.
 - Essen und trinken Sie regelmässig.
 - Nehmen Sie die Schmerzmittel nach dem Plan, den Sie mitbekommen haben, und bevor der Schmerz stark wird. So bleibt er gut erträglich, und Sie können sich bewegen und schlafen.
@@ -217,7 +217,7 @@ Manche Menschen brauchen vor oder nach einem Eingriff etwas mehr Hilfe. Sagen Si
 
 ::: tun
 - **Sie lesen lieber auf Papier oder telefonieren lieber.** Alles Wichtige steht im Faltblatt «Bitte zuerst lesen», das im Couvert liegt. Den Gesundheitsfragebogen können Sie offen lassen. Dann rufen wir Sie nach etwa [5 Tagen]{.ph} an.
-- **Jemand hilft Ihnen.** Eine Angehörige, ein Angehöriger oder eine andere Vertrauensperson darf den Fragebogen mit Ihnen ausfüllen, zum Narkosegespräch mitkommen und am Tag des Eingriffs bei Ihnen bleiben. Hören, sehen oder gehen Sie schlecht? Dann sagen Sie es der Pflege beim Ankommen.
+- **Jemand hilft Ihnen.** Eine Angehörige, ein Angehöriger oder eine andere Vertrauensperson darf den Fragebogen mit Ihnen ausfüllen, zum Anästhesiegespräch mitkommen und am Tag des Eingriffs bei Ihnen bleiben. Hören, sehen oder gehen Sie schlecht? Dann sagen Sie es der Pflege beim Ankommen.
 - **Niemand kann Sie abholen oder in der ersten Nacht bei Ihnen sein.** Sagen Sie es uns früh. Wir suchen mit Ihnen eine Lösung: [Ansprechstelle und Telefon]{.ph}.
 - **Sie brauchen in den ersten Tagen Unterstützung zu Hause.** Das kann die Spitex sein (Pflege zu Hause) oder Hilfe beim Einkaufen und auf der Treppe. Wir planen das vor dem Eingriff mit Ihnen: [Ansprechstelle und Telefon]{.ph}.
 :::
